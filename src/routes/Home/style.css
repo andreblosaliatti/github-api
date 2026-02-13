@@ -1,0 +1,11 @@
+.home-container {
+    margin-left: 20px;
+}
+
+button {
+    background-color: #1890FF;
+    color: white;
+    cursor: pointer;
+    border: none;
+    padding: 6px;
+}
